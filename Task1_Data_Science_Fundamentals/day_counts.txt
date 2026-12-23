@@ -1,0 +1,4 @@
+Sat,87
+Sun,76
+Thur,62
+Fri,19

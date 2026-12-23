@@ -1,0 +1,195 @@
+{
+  "rows": 41188,
+  "duplicates": 12,
+  "positive_rate_pct": 11.27,
+  "unknown_counts": {
+    "job": 330,
+    "marital": 80,
+    "education": 1731,
+    "default": 8597,
+    "housing": 990,
+    "loan": 990
+  },
+  "rows_after_dedup": 41176,
+  "rate_by_poutcome": {
+    "success": 65.1,
+    "failure": 14.2,
+    "nonexistent": 8.8
+  },
+  "rate_by_contact": {
+    "cellular": 14.7,
+    "telephone": 5.2
+  },
+  "rate_by_month": {
+    "mar": 50.5,
+    "dec": 48.9,
+    "sep": 44.9,
+    "oct": 43.9,
+    "apr": 20.5,
+    "aug": 10.6,
+    "jun": 10.5,
+    "nov": 10.1,
+    "jul": 9.0,
+    "may": 6.4
+  },
+  "rate_by_job_top": {
+    "student": 31.4,
+    "retired": 25.3,
+    "unemployed": 14.2
+  },
+  "rate_by_euribor_quintile": {
+    "0.63-1.30": 29.7,
+    "1.30-4.19": 10.8,
+    "4.19-4.86": 3.6,
+    "4.86-4.96": 5.5,
+    "4.96-5.04": 5.5
+  },
+  "corr_euribor_employed": 0.945,
+  "no_skill_pr_auc": 0.1127,
+  "model_scores": {
+    "Logistic Regression": {
+      "cv_auc_mean": 0.7879,
+      "cv_auc_std": 0.0111,
+      "test_roc_auc": 0.8017,
+      "test_pr_auc": 0.4435,
+      "brier": 0.162
+    },
+    "Random Forest": {
+      "cv_auc_mean": 0.7957,
+      "cv_auc_std": 0.0139,
+      "test_roc_auc": 0.8114,
+      "test_pr_auc": 0.4909,
+      "brier": 0.1455
+    },
+    "Hist Gradient Boosting": {
+      "cv_auc_mean": 0.7975,
+      "cv_auc_std": 0.012,
+      "test_roc_auc": 0.8116,
+      "test_pr_auc": 0.4831,
+      "brier": 0.0755
+    }
+  },
+  "best_model": "Hist Gradient Boosting",
+  "gains": [
+    {
+      "decile": 1,
+      "clients": 1030,
+      "subscribers": 533,
+      "rate_%": 51.7,
+      "cum_capture_%": 45.9,
+      "lift": 4.59
+    },
+    {
+      "decile": 2,
+      "clients": 1030,
+      "subscribers": 232,
+      "rate_%": 22.5,
+      "cum_capture_%": 65.9,
+      "lift": 2.0
+    },
+    {
+      "decile": 3,
+      "clients": 1030,
+      "subscribers": 97,
+      "rate_%": 9.4,
+      "cum_capture_%": 74.3,
+      "lift": 0.83
+    },
+    {
+      "decile": 4,
+      "clients": 1030,
+      "subscribers": 57,
+      "rate_%": 5.5,
+      "cum_capture_%": 79.2,
+      "lift": 0.49
+    },
+    {
+      "decile": 5,
+      "clients": 1029,
+      "subscribers": 52,
+      "rate_%": 5.1,
+      "cum_capture_%": 83.7,
+      "lift": 0.45
+    },
+    {
+      "decile": 6,
+      "clients": 1029,
+      "subscribers": 42,
+      "rate_%": 4.1,
+      "cum_capture_%": 87.3,
+      "lift": 0.36
+    },
+    {
+      "decile": 7,
+      "clients": 1029,
+      "subscribers": 40,
+      "rate_%": 3.9,
+      "cum_capture_%": 90.8,
+      "lift": 0.35
+    },
+    {
+      "decile": 8,
+      "clients": 1029,
+      "subscribers": 42,
+      "rate_%": 4.1,
+      "cum_capture_%": 94.4,
+      "lift": 0.36
+    },
+    {
+      "decile": 9,
+      "clients": 1029,
+      "subscribers": 36,
+      "rate_%": 3.5,
+      "cum_capture_%": 97.5,
+      "lift": 0.31
+    },
+    {
+      "decile": 10,
+      "clients": 1029,
+      "subscribers": 29,
+      "rate_%": 2.8,
+      "cum_capture_%": 100.0,
+      "lift": 0.25
+    }
+  ],
+  "top20_capture_pct": 65.9,
+  "top20_lift": 3.3,
+  "top10_rate_pct": 51.7,
+  "threshold": 0.18,
+  "confusion": {
+    "tn": 8289,
+    "fp": 845,
+    "fn": 458,
+    "tp": 702
+  },
+  "precision": 0.454,
+  "recall": 0.605,
+  "f1": 0.519,
+  "default_threshold_recall": 0.238,
+  "importance_auc_drop": {
+    "nr.employed": 0.0636,
+    "month": 0.0464,
+    "contact": 0.0263,
+    "euribor3m": 0.0145,
+    "campaign_capped": 0.0041,
+    "pdays_clean": 0.004,
+    "day_of_week": 0.0038,
+    "cons.price.idx": 0.0028
+  },
+  "fn_median_euribor": 4.8575,
+  "tp_median_euribor": 0.881,
+  "fn_share_never_contacted_pct": 99.6,
+  "temporal": {
+    "train_positive_pct": 6.4,
+    "test_positive_pct": 30.8,
+    "roc_auc": 0.66,
+    "pr_auc": 0.474,
+    "mean_predicted_pct": 11.9,
+    "early_median_euribor": 4.86,
+    "early_cellular_pct": 57.3,
+    "early_prev_success_pct": 0.5,
+    "late_median_euribor": 1.05,
+    "late_cellular_pct": 88.0,
+    "late_prev_success_pct": 14.6
+  }
+}

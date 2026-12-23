@@ -1,0 +1,7 @@
+# local-only
+Submission/
+__pycache__/
+.ipynb_checkpoints/
+*.db
+venv/
+.venv/

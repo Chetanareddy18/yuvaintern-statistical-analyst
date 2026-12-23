@@ -1,0 +1,69 @@
+{
+  "rows": 17379,
+  "missing_hours": 165,
+  "missing_values": 0,
+  "duplicates": 0,
+  "zero_humidity_hours": 22,
+  "zero_wind_hours": 2180,
+  "heavy_rain_hours": 3,
+  "demand_outliers": 533,
+  "total_2011": 1243103,
+  "total_2012": 2049576,
+  "yoy_growth_pct": 64.9,
+  "registered_share_pct": 81.2,
+  "mean_hourly_by_season": {
+    "spring": 111.1,
+    "winter": 198.9,
+    "summer": 208.3,
+    "fall": 236.0
+  },
+  "peak_month": "Sep 2012",
+  "peak_month_total": 218573,
+  "low_month": "Jan 2011",
+  "low_month_total": 38189,
+  "workday_peak_hours": {
+    "17": 525,
+    "18": 492
+  },
+  "weekend_peak_hours": {
+    "13": 373,
+    "12": 366
+  },
+  "quietest_hour_mean": 6.4,
+  "quietest_hour": 4,
+  "casual_share_pct": {
+    "weekend/holiday": 31.7,
+    "working day": 13.2
+  },
+  "mean_by_temp_band": {
+    "(0, 5]": 48.6,
+    "(5, 10]": 72.3,
+    "(10, 15]": 123.7,
+    "(15, 20]": 168.4,
+    "(20, 25]": 209.5,
+    "(25, 30]": 234.7,
+    "(30, 35]": 330.3,
+    "(35, 40]": 317.9
+  },
+  "mean_by_weather": {
+    "clear": 204.9,
+    "mist/cloudy": 175.2,
+    "rain/snow": 111.5
+  },
+  "rain_drop_pct": 45.6,
+  "rain_drop_daytime_pct": 47.5,
+  "kruskal_weather_p": 6.3e-87,
+  "spearman_daily_cnt": {
+    "temp_c": 0.62,
+    "humidity": -0.1,
+    "wind": -0.22,
+    "casual": 0.75,
+    "registered": 0.94
+  },
+  "cnt_skew": 1.28,
+  "cnt_median": 142.0,
+  "cnt_mean": 189.5,
+  "daily_mean_workday": 4585,
+  "daily_mean_weekend": 4330,
+  "workday_vs_weekend_p": 0.119
+}

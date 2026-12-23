@@ -1,0 +1,88 @@
+{
+  "rows": 20640,
+  "missing_bedrooms": 207,
+  "value_capped_rows": 965,
+  "age_capped_rows": 1273,
+  "median_value_by_proximity": {
+    "ISLAND": 414700.0,
+    "NEAR BAY": 233800.0,
+    "NEAR OCEAN": 229450.0,
+    "<1H OCEAN": 214850.0,
+    "INLAND": 108500.0
+  },
+  "corr_with_value": {
+    "median_income": 0.69,
+    "housing_median_age": 0.11,
+    "rooms_per_household": 0.15,
+    "bedrooms_per_room": -0.26,
+    "people_per_household": -0.02,
+    "latitude": -0.14,
+    "longitude": -0.05
+  },
+  "train_rows": 15740,
+  "test_rows": 3935,
+  "baseline_rmse": 96427,
+  "model_scores": {
+    "Linear Regression": {
+      "cv_rmse_mean": 60895.863,
+      "cv_rmse_std": 1450.208,
+      "test_rmse": 58105.805,
+      "test_mae": 42912.75,
+      "test_r2": 0.637,
+      "seconds": 9.411
+    },
+    "Ridge (alpha=10)": {
+      "cv_rmse_mean": 60918.597,
+      "cv_rmse_std": 1470.083,
+      "test_rmse": 58147.746,
+      "test_mae": 42941.765,
+      "test_r2": 0.636,
+      "seconds": 13.941
+    },
+    "Random Forest": {
+      "cv_rmse_mean": 45932.166,
+      "cv_rmse_std": 1009.053,
+      "test_rmse": 43249.349,
+      "test_mae": 28955.711,
+      "test_r2": 0.799,
+      "seconds": 141.322
+    },
+    "Hist Gradient Boosting": {
+      "cv_rmse_mean": 42261.238,
+      "cv_rmse_std": 857.697,
+      "test_rmse": 39414.171,
+      "test_mae": 26334.31,
+      "test_r2": 0.833,
+      "seconds": 12.896
+    }
+  },
+  "best_model": "Hist Gradient Boosting",
+  "permutation_importance_rmse_increase": {
+    "latitude": 50317.0,
+    "longitude": 48169.0,
+    "median_income": 29189.0,
+    "ocean_proximity": 13569.0,
+    "people_per_household": 12103.0,
+    "housing_median_age": 4639.0
+  },
+  "sql_q2": [
+    {
+      "income_group": "1 low (<30k)",
+      "districts": 7365,
+      "avg_value": 133721.0,
+      "pct_at_cap": 0.5
+    },
+    {
+      "income_group": "2 middle (30-60k)",
+      "districts": 10902,
+      "avg_value": 218966.0,
+      "pct_at_cap": 2.5
+    },
+    {
+      "income_group": "3 high (60k+)",
+      "districts": 2373,
+      "avg_value": 378207.0,
+      "pct_at_cap": 27.7
+    }
+  ]
+}
