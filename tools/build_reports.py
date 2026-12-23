@@ -38,7 +38,7 @@ class Report:
         sec = self.doc.sections[0]
         sec.left_margin = sec.right_margin = Inches(1); sec.top_margin = sec.bottom_margin = Inches(0.9)
         self._cover(task_no, title, subtitle)
-        self._footer(f"Task {task_no} – {title}")
+        self._footer(f"{task_no if isinstance(task_no, str) else f'Task {task_no}'} – {title}")
 
     def _cover(self, n, title, subtitle):
         d = self.doc
@@ -46,7 +46,7 @@ class Report:
         p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         r = p.add_run(INTERNSHIP.upper()); r.font.size = Pt(12); r.bold = True; r.font.color.rgb = RGBColor(0x2E, 0x86, 0x6B)
         p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        r = p.add_run(f"Task {n}"); r.font.size = Pt(16); r.font.color.rgb = NAVY
+        r = p.add_run(n if isinstance(n, str) else f"Task {n}"); r.font.size = Pt(16); r.font.color.rgb = NAVY
         p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         r = p.add_run(title); r.font.size = Pt(26); r.bold = True; r.font.color.rgb = NAVY
         p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER

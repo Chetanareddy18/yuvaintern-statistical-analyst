@@ -1,6 +1,6 @@
 # Statistical Analyst Internship – YuvaIntern
 
-Work for the six tasks of the YuvaIntern **Statistical Analyst** virtual internship (16 Dec 2026 – 10 Feb 2027) by **Palla Chetana Reddy**.
+Work for the six tasks and the end-to-end project of the YuvaIntern **Statistical Analyst** virtual internship (16 Dec 2026 – 10 Feb 2027) by **Palla Chetana Reddy**.
 
 Every task has an executed Jupyter notebook (code, output and charts), the same code as a plain Python script, a `results.json` holding every number quoted in the report, and the charts in `figures/`.
 
@@ -12,6 +12,7 @@ Every task has an executed Jupyter notebook (code, output and charts), the same 
 | 4 | Data Science Tool Mastery | California Housing (20,640 districts) | scikit-learn pipelines and 4 models, 6 SQL queries, interactive Plotly dashboard | [Task4_Tool_Mastery_Project](Task4_Tool_Mastery_Project) |
 | 5 | Analytics Report & Insights | IBM Telco Customer Churn (7,043 customers) | KPIs, segments, revenue at risk, odds ratios, prioritised recommendations | [Task5_Analytics_Report_and_Insights](Task5_Analytics_Report_and_Insights) |
 | 6 | Final Capstone Project | UCI Bank Marketing (41,188 calls) | End-to-end classifier, lift/gains, threshold tuning, error analysis, time-drift check, slide deck | [Task6_Capstone_Project](Task6_Capstone_Project) |
+| Project | Finance Root-Cause Analysis (Project path) | Simulated wealth-management firm (~967k rows, 5 sources) | Pre-registered hypotheses, statistical tests, driver tree explaining 96.8 % of the decline, early warning 16 weeks ahead, 2-page memo | [Project_Finance_Root_Cause_Analysis](Project_Finance_Root_Cause_Analysis) |
 
 ## Main results
 

@@ -50,14 +50,14 @@ for _, c in comp.iterrows():
                                 "volume": rng.integers(5_000, 900_000, len(days))}))
 prices = pd.concat(prices, ignore_index=True)
 
-quarters = pd.period_range("2024Q1", "2026Q2", freq="Q-MAR")          # Indian FY quarters, FY24Q4 .. FY27Q2
+quarters = pd.period_range("2024Q1", "2027Q2", freq="Q-MAR")          # Indian FY quarters FY24Q1 (Apr-Jun 2023) .. FY27Q2 (Jul-Sep 2026)
 fin = []
 for _, c in comp.iterrows():
     rev0 = rng.uniform(200, 20_000)                                       # Rs crore
     for i, q in enumerate(quarters):
-        trend = 1 + 0.02 * i - (0.25 if c.selloff and q >= pd.Period("2026Q1", "Q-MAR") else 0)
+        trend = 1 + 0.02 * i - (0.25 if c.selloff and q >= pd.Period("2027Q1", "Q-MAR") else 0)
         rev = rev0 * trend * rng.normal(1, 0.05)
-        npm = rng.normal(0.10, 0.03) - (0.08 if c.missed_filing and q >= pd.Period("2025Q4", "Q-MAR") else 0)
+        npm = rng.normal(0.10, 0.03) - (0.08 if c.missed_filing and q >= pd.Period("2026Q3", "Q-MAR") else 0)
         fin.append({"company_id": c.company_id, "fiscal_quarter": f"FY{q.qyear % 100}Q{q.quarter}", "quarter_end": q.end_time.date(),
                     "revenue": rev, "net_profit": rev * npm, "total_debt": rev * rng.uniform(0.3, 1.8)})
 fin = pd.DataFrame(fin)

@@ -1,0 +1,577 @@
+{
+  "row_counts": {
+    "customer_kyc": 65100,
+    "loans": 78125,
+    "repayments": 701798,
+    "stock_prices": 120000,
+    "company_financials": 1640,
+    "companies": 120
+  },
+  "total_rows": 966783,
+  "kyc": {
+    "rows": 65100,
+    "customers": 62000,
+    "dup_customers": 3100,
+    "naive_join_extra_rows": 3895
+  },
+  "units": {
+    "repay_lakh_rows": 80926,
+    "repay_blank_unit": 6970,
+    "rule_accuracy": 1.0,
+    "loan_lakh_rows": 14160
+  },
+  "missing_fin_quarters": 40,
+  "missed_filers": 18,
+  "headline": {
+    "baseline_ce": 94.32,
+    "decline_ce": 90.47,
+    "drop_pp": -3.84,
+    "q1_fy27": 92.48,
+    "q2_fy27": 88.75,
+    "uncollected_cr": 39.1
+  },
+  "ce_by_quarter": {
+    "FY26Q1": {
+      "CE_MIS_%": 94.62,
+      "CE_value_date_%": 95.85,
+      "EMIs": 92554.0,
+      "amount_due_cr": 349.24
+    },
+    "FY26Q2": {
+      "CE_MIS_%": 94.31,
+      "CE_value_date_%": 95.59,
+      "EMIs": 100928.0,
+      "amount_due_cr": 374.45
+    },
+    "FY26Q3": {
+      "CE_MIS_%": 94.28,
+      "CE_value_date_%": 95.44,
+      "EMIs": 107963.0,
+      "amount_due_cr": 396.33
+    },
+    "FY26Q4": {
+      "CE_MIS_%": 94.11,
+      "CE_value_date_%": 95.39,
+      "EMIs": 115331.0,
+      "amount_due_cr": 419.12
+    },
+    "FY27Q1": {
+      "CE_MIS_%": 92.48,
+      "CE_value_date_%": 93.76,
+      "EMIs": 131104.0,
+      "amount_due_cr": 471.21
+    },
+    "FY27Q2": {
+      "CE_MIS_%": 88.75,
+      "CE_value_date_%": 91.22,
+      "EMIs": 153918.0,
+      "amount_due_cr": 546.81
+    }
+  },
+  "concentration": {
+    "product": {
+      "Insta Personal Loan": {
+        "share_base_%": 0.21,
+        "share_decl_%": 13.71,
+        "CE_base": 72.08,
+        "CE_decl": 76.65,
+        "rate_pp": 0.63,
+        "mix_pp": -3.0,
+        "contribution_pp": -2.37,
+        "share_of_drop_%": 61.85
+      },
+      "Loan Against Shares": {
+        "share_base_%": 42.8,
+        "share_decl_%": 36.11,
+        "CE_base": 94.71,
+        "CE_decl": 91.83,
+        "rate_pp": -1.04,
+        "mix_pp": -0.03,
+        "contribution_pp": -1.07,
+        "share_of_drop_%": 27.79
+      },
+      "Loan Against Mutual Funds": {
+        "share_base_%": 21.12,
+        "share_decl_%": 16.93,
+        "CE_base": 95.64,
+        "CE_decl": 94.96,
+        "rate_pp": -0.11,
+        "mix_pp": -0.06,
+        "contribution_pp": -0.17,
+        "share_of_drop_%": 4.42
+      },
+      "Business Loan": {
+        "share_base_%": 16.6,
+        "share_decl_%": 16.1,
+        "CE_base": 93.56,
+        "CE_decl": 92.63,
+        "rate_pp": -0.15,
+        "mix_pp": 0.0,
+        "contribution_pp": -0.15,
+        "share_of_drop_%": 3.81
+      },
+      "Personal Loan": {
+        "share_base_%": 19.27,
+        "share_decl_%": 17.15,
+        "CE_base": 92.89,
+        "CE_decl": 92.22,
+        "rate_pp": -0.12,
+        "mix_pp": 0.03,
+        "contribution_pp": -0.09,
+        "share_of_drop_%": 2.24
+      }
+    },
+    "branch": {
+      "Silchar": {
+        "share_base_%": 12.15,
+        "share_decl_%": 17.49,
+        "CE_base": 94.3,
+        "CE_decl": 86.31,
+        "rate_pp": -1.4,
+        "mix_pp": -0.0,
+        "contribution_pp": -1.4,
+        "share_of_drop_%": 36.4
+      },
+      "Guwahati-Dispur": {
+        "share_base_%": 20.53,
+        "share_decl_%": 19.16,
+        "CE_base": 94.13,
+        "CE_decl": 91.26,
+        "rate_pp": -0.55,
+        "mix_pp": 0.0,
+        "contribution_pp": -0.55,
+        "share_of_drop_%": 14.28
+      },
+      "Guwahati-Paltan Bazaar": {
+        "share_base_%": 14.65,
+        "share_decl_%": 13.72,
+        "CE_base": 94.52,
+        "CE_decl": 91.56,
+        "rate_pp": -0.41,
+        "mix_pp": -0.0,
+        "contribution_pp": -0.41,
+        "share_of_drop_%": 10.63
+      },
+      "Jorhat": {
+        "share_base_%": 11.51,
+        "share_decl_%": 10.89,
+        "CE_base": 94.36,
+        "CE_decl": 91.23,
+        "rate_pp": -0.34,
+        "mix_pp": -0.0,
+        "contribution_pp": -0.34,
+        "share_of_drop_%": 8.88
+      },
+      "Dibrugarh": {
+        "share_base_%": 10.9,
+        "share_decl_%": 9.99,
+        "CE_base": 94.48,
+        "CE_decl": 91.51,
+        "rate_pp": -0.3,
+        "mix_pp": -0.0,
+        "contribution_pp": -0.3,
+        "share_of_drop_%": 7.77
+      },
+      "Shillong": {
+        "share_base_%": 11.16,
+        "share_decl_%": 10.6,
+        "CE_base": 94.22,
+        "CE_decl": 91.36,
+        "rate_pp": -0.3,
+        "mix_pp": 0.0,
+        "contribution_pp": -0.3,
+        "share_of_drop_%": 7.87
+      },
+      "Tezpur": {
+        "share_base_%": 10.25,
+        "share_decl_%": 9.67,
+        "CE_base": 94.23,
+        "CE_decl": 91.31,
+        "rate_pp": -0.28,
+        "mix_pp": 0.0,
+        "contribution_pp": -0.28,
+        "share_of_drop_%": 7.36
+      },
+      "Nagaon": {
+        "share_base_%": 8.85,
+        "share_decl_%": 8.49,
+        "CE_base": 94.4,
+        "CE_decl": 91.27,
+        "rate_pp": -0.27,
+        "mix_pp": -0.0,
+        "contribution_pp": -0.27,
+        "share_of_drop_%": 6.92
+      }
+    },
+    "segment": {
+      "New-to-Credit": {
+        "share_base_%": 2.97,
+        "share_decl_%": 10.81,
+        "CE_base": 88.74,
+        "CE_decl": 77.29,
+        "rate_pp": -1.24,
+        "mix_pp": -0.44,
+        "contribution_pp": -1.67,
+        "share_of_drop_%": 43.6
+      },
+      "Mass Affluent": {
+        "share_base_%": 33.74,
+        "share_decl_%": 33.65,
+        "CE_base": 93.52,
+        "CE_decl": 90.26,
+        "rate_pp": -1.1,
+        "mix_pp": 0.0,
+        "contribution_pp": -1.1,
+        "share_of_drop_%": 28.55
+      },
+      "Affluent": {
+        "share_base_%": 41.04,
+        "share_decl_%": 36.19,
+        "CE_base": 94.78,
+        "CE_decl": 92.88,
+        "rate_pp": -0.69,
+        "mix_pp": -0.02,
+        "contribution_pp": -0.71,
+        "share_of_drop_%": 18.47
+      },
+      "HNI": {
+        "share_base_%": 22.24,
+        "share_decl_%": 19.35,
+        "CE_base": 95.41,
+        "CE_decl": 93.7,
+        "rate_pp": -0.33,
+        "mix_pp": -0.03,
+        "contribution_pp": -0.36,
+        "share_of_drop_%": 9.48
+      }
+    },
+    "channel": {
+      "DSA": {
+        "share_base_%": 0.17,
+        "share_decl_%": 10.95,
+        "CE_base": 72.25,
+        "CE_decl": 76.67,
+        "rate_pp": 0.48,
+        "mix_pp": -2.38,
+        "contribution_pp": -1.89,
+        "share_of_drop_%": 49.32
+      },
+      "Branch RM": {
+        "share_base_%": 78.32,
+        "share_decl_%": 68.13,
+        "CE_base": 94.35,
+        "CE_decl": 92.55,
+        "rate_pp": -1.22,
+        "mix_pp": -0.0,
+        "contribution_pp": -1.23,
+        "share_of_drop_%": 31.95
+      },
+      "Digital": {
+        "share_base_%": 21.51,
+        "share_decl_%": 20.93,
+        "CE_base": 94.38,
+        "CE_decl": 90.92,
+        "rate_pp": -0.72,
+        "mix_pp": -0.0,
+        "contribution_pp": -0.72,
+        "share_of_drop_%": 18.82
+      }
+    }
+  },
+  "H1": {
+    "dose": {
+      "<10%": {
+        "EMIs": 87808,
+        "on_time_pct": 97.59
+      },
+      "10-15%": {
+        "EMIs": 30879,
+        "on_time_pct": 97.47
+      },
+      "15-20%": {
+        "EMIs": 22224,
+        "on_time_pct": 97.22
+      },
+      "20-30%": {
+        "EMIs": 25479,
+        "on_time_pct": 95.2
+      },
+      ">30%": {
+        "EMIs": 20022,
+        "on_time_pct": 85.39
+      }
+    },
+    "stressed_share_pct": {
+      "baseline": 19.3,
+      "decline": 32.9
+    },
+    "chi2": 3831.6,
+    "p": 0.0,
+    "coef_drawdown": -5.864,
+    "p_drawdown": 0.0,
+    "coef_drawdown_baseline": -4.789,
+    "missed_filer_fall": -0.409,
+    "other_midsmall_fall": -0.057,
+    "large_fall": 0.044,
+    "p_filers": 2.21e-07,
+    "las_ce_base": 95.96,
+    "las_ce_decl": 93.69
+  },
+  "H2": {
+    "by_segment": {
+      "Insta Personal Loan": {
+        "Affluent": 87.6,
+        "Mass Affluent": 84.0,
+        "New-to-Credit": 76.1
+      },
+      "Personal Loan": {
+        "Affluent": 96.6,
+        "Mass Affluent": 94.9,
+        "New-to-Credit": 91.8
+      }
+    },
+    "chi2": 7643.8,
+    "p": 0.0,
+    "odds_ratio_insta": 0.372,
+    "p_insta": 1.37e-310,
+    "insta_by_emi_no": {
+      "1": 73.0,
+      "2": 72.4,
+      "3": 87.0,
+      "4": 86.3
+    },
+    "pl_by_emi_no": {
+      "1": 95.1,
+      "2": 94.6,
+      "3": 94.7,
+      "4": 94.8
+    },
+    "median_score": {
+      "Insta Personal Loan": 649.0,
+      "Personal Loan": 726.0
+    },
+    "insta_ce_decl": 78.81,
+    "insta_share_decl_pct": 13.7,
+    "insta_dsa_share_pct": 80.0,
+    "by_score": {
+      "(300, 650]": {
+        "Insta Personal Loan": 75.4,
+        "Personal Loan": 89.8
+      },
+      "(650, 700]": {
+        "Insta Personal Loan": 82.5,
+        "Personal Loan": 93.1
+      },
+      "(700, 750]": {
+        "Insta Personal Loan": 86.2,
+        "Personal Loan": 95.0
+      },
+      "(750, 900]": {
+        "Insta Personal Loan": 90.8,
+        "Personal Loan": 96.7
+      }
+    }
+  },
+  "H3": {
+    "gap_base": 0.01,
+    "gap_decl": -4.64,
+    "p_ttest": 0.0001,
+    "insta_share_silchar": 40.2,
+    "insta_share_others": 8.1,
+    "coef_raw": -0.668,
+    "p_raw": 4.35e-247,
+    "coef_controlled": -0.002,
+    "p_controlled": 0.92,
+    "ce_ex_insta": {
+      "baseline_others": 95.59,
+      "baseline_silchar": 95.69,
+      "decline_others": 94.56,
+      "decline_silchar": 94.58
+    }
+  },
+  "H4": {
+    "lag_qe_by_quarter": {
+      "2025Q1": 2.97,
+      "2025Q2": 3.0,
+      "2025Q3": 3.02,
+      "2025Q4": 2.98,
+      "2026Q1": 2.99,
+      "2026Q2": 3.01,
+      "2026Q3": 4.93
+    },
+    "lag_other_weeks": 0.5,
+    "p_qe_vs_other": 0.0,
+    "p_sep_vs_prev_qe": 0.0,
+    "gap_by_quarter": {
+      "FY26Q1": 1.23,
+      "FY26Q2": 1.28,
+      "FY26Q3": 1.16,
+      "FY26Q4": 1.28,
+      "FY27Q1": 1.28,
+      "FY27Q2": 2.47
+    }
+  },
+  "H5": {
+    "cells": {
+      "before_fixed": 95.77,
+      "before_floating": 95.69,
+      "after_fixed": 95.68,
+      "after_floating": 95.56
+    },
+    "did_pp": -0.04,
+    "coef": -0.0591,
+    "p": 0.149
+  },
+  "H6": {
+    "comparison": {
+      "FY26Q1": {
+        "raw_naive": 94.61,
+        "cleaned": 94.62,
+        "difference": -0.010000000000005116
+      },
+      "FY26Q2": {
+        "raw_naive": 94.34,
+        "cleaned": 94.31,
+        "difference": 0.030000000000001137
+      },
+      "FY26Q3": {
+        "raw_naive": 94.31,
+        "cleaned": 94.28,
+        "difference": 0.030000000000001137
+      },
+      "FY26Q4": {
+        "raw_naive": 94.05,
+        "cleaned": 94.11,
+        "difference": -0.060000000000002274
+      },
+      "FY27Q1": {
+        "raw_naive": 92.47,
+        "cleaned": 92.48,
+        "difference": -0.010000000000005116
+      },
+      "FY27Q2": {
+        "raw_naive": 88.63,
+        "cleaned": 88.75,
+        "difference": -0.12000000000000455
+      }
+    },
+    "lakh_share_by_q": {
+      "FY26Q1": 11.9,
+      "FY26Q2": 12.0,
+      "FY26Q3": 12.0,
+      "FY26Q4": 11.9,
+      "FY27Q1": 11.5,
+      "FY27Q2": 11.0
+    },
+    "raw_rows": 737270,
+    "phantom_rows": 35472
+  },
+  "driver_tree": {
+    "total_pp": -3.84,
+    "timing_pp": -0.69,
+    "insta_pp": -2.11,
+    "las_pp": -0.92,
+    "residual_pp": -0.12,
+    "explained_pct": 96.8,
+    "insta_early_emi_share": 0.679,
+    "las_deep_share": 0.892,
+    "las_missed_filer_share": 0.559,
+    "timing_pct": 18.0,
+    "insta_pct": 54.9,
+    "las_pct": 23.9,
+    "residual_pct": 3.1
+  },
+  "driver_tree_alt_order": {
+    "las_pp": -0.75,
+    "insta_pp": -2.29
+  },
+  "oneoff": {
+    "qe_gap_weeks": {
+      "2026-09-28": 25.41,
+      "2026-09-21": 24.73,
+      "2026-03-23": 15.68,
+      "2025-06-23": 13.96,
+      "2025-09-22": 13.88,
+      "2025-12-22": 13.83
+    },
+    "normal_week_gap": 0.0,
+    "structural_slope_pp_per_month": -0.801,
+    "slope_p": 0.0006
+  },
+  "early_warning": {
+    "drop_week": "2026-06-29",
+    "alerts": {
+      "first_emi_bounce_%": "2026-03-09",
+      "stressed_pledge_%": "2026-06-08",
+      "posting_backlog_%": "2026-09-28"
+    },
+    "first_alert": "2026-03-09",
+    "lead_weeks": 16.0
+  },
+  "causation": {
+    "insta_ce_by_month": {
+      "2026-03": 74.1,
+      "2026-04": 72.9,
+      "2026-05": 77.0,
+      "2026-06": 77.2,
+      "2026-07": 78.0,
+      "2026-08": 80.0,
+      "2026-09": 80.7
+    },
+    "branch_table": {
+      "Dibrugarh": {
+        "insta_share_%": 8.25,
+        "ce_change_pp": -2.33,
+        "ce_change_ex_insta_pp": -0.95
+      },
+      "Guwahati-Dispur": {
+        "insta_share_%": 8.12,
+        "ce_change_pp": -2.18,
+        "ce_change_ex_insta_pp": -0.99
+      },
+      "Guwahati-Paltan Bazaar": {
+        "insta_share_%": 8.19,
+        "ce_change_pp": -2.35,
+        "ce_change_ex_insta_pp": -0.99
+      },
+      "Jorhat": {
+        "insta_share_%": 8.16,
+        "ce_change_pp": -2.36,
+        "ce_change_ex_insta_pp": -1.04
+      },
+      "Nagaon": {
+        "insta_share_%": 8.24,
+        "ce_change_pp": -2.46,
+        "ce_change_ex_insta_pp": -1.24
+      },
+      "Shillong": {
+        "insta_share_%": 7.61,
+        "ce_change_pp": -2.07,
+        "ce_change_ex_insta_pp": -0.93
+      },
+      "Silchar": {
+        "insta_share_%": 40.15,
+        "ce_change_pp": -7.25,
+        "ce_change_ex_insta_pp": -1.11
+      },
+      "Tezpur": {
+        "insta_share_%": 8.21,
+        "ce_change_pp": -2.37,
+        "ce_change_ex_insta_pp": -1.18
+      }
+    },
+    "r_dose": -1.0,
+    "p_dose": 0.0,
+    "r_placebo": -0.21,
+    "p_placebo": 0.616,
+    "ntc_other_loans": {
+      "baseline": 90.75,
+      "decline": 91.1
+    },
+    "both_customers": 3517,
+    "both_other_loan_rates": {
+      "baseline": 94.22,
+      "decline": 94.4
+    }
+  }
+}
