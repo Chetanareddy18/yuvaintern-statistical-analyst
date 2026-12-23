@@ -1,0 +1,121 @@
+company_id,company_name,sector,cap_bucket
+C000,Luit Technologies Ltd,IT Services,Large
+C001,Barak Infra Projects Ltd,Infrastructure,Large
+C002,Kopili Estates Ltd,Tea & Plantations,Large
+C003,Manas Lifesciences Ltd,Pharma,Large
+C004,Dhansiri Chemicals Ltd,Specialty Chemicals,Large
+C005,Subansiri Finserv Ltd,Financial Services,Large
+C006,Kaziranga Estates Ltd,Tea & Plantations,Large
+C007,Majuli Chemicals Ltd,Specialty Chemicals,Large
+C008,Umiam Lifesciences Ltd,Pharma,Large
+C009,Dihing Chemicals Ltd,Specialty Chemicals,Large
+C010,Jatinga Technologies Ltd,IT Services,Large
+C011,Haflong Technologies Ltd,IT Services,Large
+C012,Luit Lifesciences Ltd,Pharma,Large
+C013,Barak Power Systems Ltd,Power,Large
+C014,Kopili Lifesciences Ltd,Pharma,Large
+C015,Manas Infra Projects Ltd,Infrastructure,Large
+C016,Dhansiri Technologies Ltd,IT Services,Large
+C017,Subansiri Lifesciences Ltd,Pharma,Large
+C018,Kaziranga Estates Ltd II,Tea & Plantations,Large
+C019,Majuli Chemicals Ltd II,Specialty Chemicals,Large
+C020,Umiam Infra Projects Ltd,Infrastructure,Large
+C021,Dihing Power Systems Ltd,Power,Large
+C022,Jatinga Lifesciences Ltd,Pharma,Large
+C023,Haflong Power Systems Ltd,Power,Large
+C024,Luit Chemicals Ltd,Specialty Chemicals,Large
+C025,Barak Lifesciences Ltd,Pharma,Large
+C026,Kopili Consumer Products Ltd,Consumer,Large
+C027,Manas Technologies Ltd,IT Services,Large
+C028,Dhansiri Estates Ltd,Tea & Plantations,Large
+C029,Subansiri Consumer Products Ltd,Consumer,Large
+C030,Kaziranga Lifesciences Ltd,Pharma,Mid
+C031,Majuli Technologies Ltd,IT Services,Mid
+C032,Umiam Lifesciences Ltd II,Pharma,Mid
+C033,Dihing Finserv Ltd,Financial Services,Mid
+C034,Jatinga Finserv Ltd,Financial Services,Mid
+C035,Haflong Chemicals Ltd,Specialty Chemicals,Mid
+C036,Luit Infra Projects Ltd,Infrastructure,Mid
+C037,Barak Chemicals Ltd,Specialty Chemicals,Mid
+C038,Kopili Infra Projects Ltd,Infrastructure,Mid
+C039,Manas Infra Projects Ltd II,Infrastructure,Mid
+C040,Dhansiri Technologies Ltd II,IT Services,Mid
+C041,Subansiri Consumer Products Ltd II,Consumer,Mid
+C042,Kaziranga Estates Ltd II,Tea & Plantations,Mid
+C043,Majuli Finserv Ltd,Financial Services,Mid
+C044,Umiam Chemicals Ltd,Specialty Chemicals,Mid
+C045,Dihing Lifesciences Ltd,Pharma,Mid
+C046,Jatinga Technologies Ltd II,IT Services,Mid
+C047,Haflong Estates Ltd,Tea & Plantations,Mid
+C048,Luit Finserv Ltd,Financial Services,Mid
+C049,Barak Finserv Ltd,Financial Services,Mid
+C050,Kopili Power Systems Ltd,Power,Mid
+C051,Manas Chemicals Ltd,Specialty Chemicals,Mid
+C052,Dhansiri Infra Projects Ltd,Infrastructure,Mid
+C053,Subansiri Infra Projects Ltd,Infrastructure,Mid
+C054,Kaziranga Finserv Ltd,Financial Services,Mid
+C055,Majuli Consumer Products Ltd,Consumer,Mid
+C056,Umiam Chemicals Ltd II,Specialty Chemicals,Mid
+C057,Dihing Finserv Ltd II,Financial Services,Mid
+C058,Jatinga Lifesciences Ltd II,Pharma,Mid
+C059,Haflong Chemicals Ltd II,Specialty Chemicals,Mid
+C060,Luit Power Systems Ltd,Power,Mid
+C061,Barak Infra Projects Ltd II,Infrastructure,Mid
+C062,Kopili Power Systems Ltd II,Power,Mid
+C063,Manas Technologies Ltd II,IT Services,Mid
+C064,Dhansiri Power Systems Ltd,Power,Mid
+C065,Subansiri Technologies Ltd,IT Services,Mid
+C066,Kaziranga Consumer Products Ltd,Consumer,Mid
+C067,Majuli Consumer Products Ltd II,Consumer,Mid
+C068,Umiam Infra Projects Ltd II,Infrastructure,Mid
+C069,Dihing Chemicals Ltd II,Specialty Chemicals,Mid
+C070,Jatinga Finserv Ltd II,Financial Services,Mid
+C071,Haflong Power Systems Ltd II,Power,Mid
+C072,Luit Technologies Ltd II,IT Services,Mid
+C073,Barak Consumer Products Ltd,Consumer,Mid
+C074,Kopili Consumer Products Ltd II,Consumer,Mid
+C075,Manas Finserv Ltd,Financial Services,Small
+C076,Dhansiri Finserv Ltd,Financial Services,Small
+C077,Subansiri Power Systems Ltd,Power,Small
+C078,Kaziranga Estates Ltd II,Tea & Plantations,Small
+C079,Majuli Chemicals Ltd II,Specialty Chemicals,Small
+C080,Umiam Finserv Ltd,Financial Services,Small
+C081,Dihing Lifesciences Ltd II,Pharma,Small
+C082,Jatinga Finserv Ltd II,Financial Services,Small
+C083,Haflong Chemicals Ltd II,Specialty Chemicals,Small
+C084,Luit Estates Ltd,Tea & Plantations,Small
+C085,Barak Chemicals Ltd II,Specialty Chemicals,Small
+C086,Kopili Estates Ltd II,Tea & Plantations,Small
+C087,Manas Lifesciences Ltd II,Pharma,Small
+C088,Dhansiri Finserv Ltd II,Financial Services,Small
+C089,Subansiri Infra Projects Ltd II,Infrastructure,Small
+C090,Kaziranga Consumer Products Ltd II,Consumer,Small
+C091,Majuli Finserv Ltd II,Financial Services,Small
+C092,Umiam Finserv Ltd II,Financial Services,Small
+C093,Dihing Consumer Products Ltd,Consumer,Small
+C094,Jatinga Lifesciences Ltd II,Pharma,Small
+C095,Haflong Infra Projects Ltd,Infrastructure,Small
+C096,Luit Infra Projects Ltd 8,Infrastructure,Small
+C097,Barak Lifesciences Ltd 8,Pharma,Small
+C098,Kopili Power Systems Ltd 8,Power,Small
+C099,Manas Consumer Products Ltd 8,Consumer,Small
+C100,Dhansiri Finserv Ltd 8,Financial Services,Small
+C101,Subansiri Consumer Products Ltd 8,Consumer,Small
+C102,Kaziranga Estates Ltd 8,Tea & Plantations,Small
+C103,Majuli Chemicals Ltd 8,Specialty Chemicals,Small
+C104,Umiam Chemicals Ltd 8,Specialty Chemicals,Small
+C105,Dihing Finserv Ltd 8,Financial Services,Small
+C106,Jatinga Lifesciences Ltd 8,Pharma,Small
+C107,Haflong Finserv Ltd 8,Financial Services,Small
+C108,Luit Technologies Ltd 9,IT Services,Small
+C109,Barak Finserv Ltd 9,Financial Services,Small
+C110,Kopili Estates Ltd 9,Tea & Plantations,Small
+C111,Manas Lifesciences Ltd 9,Pharma,Small
+C112,Dhansiri Technologies Ltd 9,IT Services,Small
+C113,Subansiri Consumer Products Ltd 9,Consumer,Small
+C114,Kaziranga Power Systems Ltd 9,Power,Small
+C115,Majuli Finserv Ltd 9,Financial Services,Small
+C116,Umiam Technologies Ltd 9,IT Services,Small
+C117,Dihing Estates Ltd 9,Tea & Plantations,Small
+C118,Jatinga Estates Ltd 9,Tea & Plantations,Small
+C119,Haflong Technologies Ltd 9,IT Services,Small
